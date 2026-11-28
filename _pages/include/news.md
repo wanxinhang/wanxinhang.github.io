@@ -20,6 +20,7 @@
 
 <ul id="news-list" tabindex="0" aria-label="News">
   <li><em>2026.11</em>: &nbsp; Our ACM MM 2026 paper won the <font color="red" bgcolor="grey">Outstanding Paper Award</font> (<font color="red" bgcolor="grey">CCF A</font>).</li>
+  <li><em>2026.11</em>: &nbsp; One paper has been accepted by IEEE-TMM (<font color="red" bgcolor="grey">CCF A, SCI 1区</font>).</li>
   <li><em>2026.11</em>: &nbsp; One paper has been accepted by IEEE-TPAMI (<font color="red" bgcolor="grey">CCF A, SCI 1区</font>).</li>
   <li><em>2026.07</em>: &nbsp; One paper has been accepted by IEEE-TPAMI (<font color="red" bgcolor="grey">CCF A, SCI 1区</font>).</li>
   <li><em>2026.07</em>: &nbsp; One paper is featured as a <font color="red" bgcolor="grey">ESI Highly Cited Paper</font>.</li>
