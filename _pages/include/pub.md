@@ -1,5 +1,31 @@
 # 📝 Publications 
 (<sup>*</sup> indicates equal contribution;  <sup>#</sup> indicates corresponding authorship.) 
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2027</div><img src='images/iclr2027_franework.png' alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+<font size = 3><h5>Known-Novel Relation Learning for Multi-view Novel Class Discovery</h5></font>
+
+**Xinhang Wan**, Jiyuan Liu<sup>#</sup>, Xinwang Liu, Ke Liang, LaiLong Luo, Yun Zhou, En Zhu. <span class="pub-citation-actions"><button class="pub-cite" type="button" aria-haspopup="dialog" data-bibtex="knrl">Cite</button><a class="pub-scholar" href="https://scholar.google.com/scholar?q=%22Known-Novel+Relation+Learning+for+Multi-view+Novel+Class+Discovery%22" target="_blank" rel="noopener noreferrer" data-scholar-title="Known-Novel Relation Learning for Multi-view Novel Class Discovery" title="View this paper on Google Scholar"><span class="pub-scholar-label"><i class="fas fa-graduation-cap" aria-hidden="true"></i> citations</span><span class="pub-scholar-count">—</span></a></span>
+
+- We make the first attempt to explicitly exploit known–novel relational knowledge for multi-view novel class discovery. Known-class prototypes are used as relation anchors to construct sample-level known–novel relations and cluster-level relation prototypes, explicitly transferring relational knowledge to novel-class clustering.
+</div>
+</div>
+
+
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2027 <font color="red">(under review)</font></div><img src='images/iccv_framework.png' alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+<font size = 3><h5>Known-Novel Relation Learning for Multi-view Novel Class Discovery</h5></font>
+
+**Xinhang Wan**, Jiyuan Liu<sup>#</sup>, Xinwang Liu, Ke Liang, LaiLong Luo, Yun Zhou, En Zhu. <span class="pub-citation-actions"><button class="pub-cite" type="button" aria-haspopup="dialog" data-bibtex="knrl">Cite</button><a class="pub-scholar" href="https://scholar.google.com/scholar?q=%22Known-Novel+Relation+Learning+for+Multi-view+Novel+Class+Discovery%22" target="_blank" rel="noopener noreferrer" data-scholar-title="Known-Novel Relation Learning for Multi-view Novel Class Discovery" title="View this paper on Google Scholar"><span class="pub-scholar-label"><i class="fas fa-graduation-cap" aria-hidden="true"></i> citations</span><span class="pub-scholar-count">—</span></a></span>
+
+- We make the first attempt to explicitly exploit known–novel relational knowledge for multi-view novel class discovery. Known-class prototypes are used as relation anchors to construct sample-level known–novel relations and cluster-level relation prototypes, explicitly transferring relational knowledge to novel-class clustering.
+</div>
+</div>
+
+
+
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICCV 2025</div><img src='images/iccv_framework.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
