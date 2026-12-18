@@ -19,6 +19,7 @@
 <p><em>(Papers as first author are bolded.)</em></p>
 
 <ul id="news-list" tabindex="0" aria-label="News">
+  <li><em>2026.12</em>: &nbsp; One paper has been accepted by IEEE-TCSVT (<font color="red" bgcolor="grey">CCF B, SCI 1区</font>).</li>
   <li><em>2026.12</em>: &nbsp; <strong>One paper has been accepted by ICLR 2027 (<font color="red" bgcolor="grey">CCF A</font>)</strong>.</li>
   <li><em>2026.12</em>: &nbsp; One paper has been accepted by AAAI 2027 (<font color="red" bgcolor="grey">CCF A</font>).</li>
   <li><em>2026.11</em>: &nbsp; Our ACM MM 2026 paper won the <font color="red" bgcolor="grey">Outstanding Paper Award</font> (<font color="red" bgcolor="grey">CCF A</font>).</li>
